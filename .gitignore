@@ -58,3 +58,6 @@ desktop.ini
 *.vcd
 *.gtkw
 *.logicdata
+
+# 本地备份，不上传
+_backup_old_repo/
