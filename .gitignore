@@ -1,0 +1,60 @@
+# 编译产物
+*.o
+*.obj
+*.a
+*.lib
+*.exe
+*.out
+*.app
+
+# Keil / MDK
+*.axf
+*.htm
+*.lnp
+*.map
+*.build_log.htm
+*.dep
+*.crf
+*.d
+*.lst
+*.bak
+Listings/
+Objects/
+DebugConfig/
+RTE/
+
+# 调试器与下载器
+*.jdebug
+*.jflash
+*.jtag
+*.svd.cache
+
+# GCC / Makefile
+build/
+*.elf
+*.bin
+*.hex
+*.map
+
+# IDE 与编辑器
+.vscode/
+.idea/
+*.code-workspace
+*.uvoptx
+*.uvguix.*
+*.eep
+*.dbgconf
+*.scvd
+
+# 系统与杂项
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+*.swp
+*.tmp
+
+# 仿真与波形
+*.vcd
+*.gtkw
+*.logicdata
