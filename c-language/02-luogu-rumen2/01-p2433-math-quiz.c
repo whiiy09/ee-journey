@@ -274,14 +274,14 @@ int main(void)
         case 14:
         {
             //int price;
-            //becase people = 10;
+            //because people = 10;
             //so :
             //price * (120 - price) = 3500;
             //price * price - 120 * price + 3500 = 0;
-            //double Δ  = sqrt((120 * 120) - 4 * 1 * 3500)
+            //double delta = sqrt((120 * 120) - 4 * 1 * 3500)
             //answer :
-            //price = (120 - Δ ) / 2;
-            //or price = (120 + Δ ) / 2;
+            //price = (120 - delta) / 2;
+            //or price = (120 + delta) / 2;
             double delta = 0;
             double p1 = 0;
             double p2 = 0;
@@ -308,7 +308,7 @@ int main(void)
         }
         default:
         {
-            printf("fause T");
+            printf("invalid T");
             break;
         }
     }
